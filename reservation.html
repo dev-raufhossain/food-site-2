@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food House - Reservation</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== START: Navigation ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top alt-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Food House</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link active" href="reservation.html">Reservation</a></li>
+          <li class="nav-item"><a class="nav-link" href="dish-detail.html">Dish Detail</a></li>
+          <li class="nav-item"><a class="nav-link" href="signup.html">Register</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- ===== END: Navigation ===== -->
+
+  <!-- ===== START: Breadcrumb ===== -->
+  <section class="alt-section py-3">
+    <div class="container">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active">Reservation</li>
+      </ol>
+    </div>
+  </section>
+  <!-- ===== END: Breadcrumb ===== -->
+
+  <!-- ===== START: Reservation Form ===== -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <h2 class="section-title">Book Your Table</h2>
+          <form id="reservationForm" class="row g-3">
+            <div class="col-md-6">
+              <label for="resName" class="form-label">Name</label>
+              <input id="resName" type="text" class="form-control" required />
+            </div>
+            <div class="col-md-6">
+              <label for="resEmail" class="form-label">Email</label>
+              <input id="resEmail" type="email" class="form-control" required />
+            </div>
+            <div class="col-md-6">
+              <label for="resPhone" class="form-label">Phone</label>
+              <input id="resPhone" type="tel" class="form-control" required />
+            </div>
+            <div class="col-md-6">
+              <label for="resGuests" class="form-label">Number of Guests</label>
+              <input id="resGuests" type="number" min="1" class="form-control" required />
+            </div>
+            <div class="col-md-6">
+              <label for="resDate" class="form-label">Date</label>
+              <input id="resDate" type="date" class="form-control" required />
+            </div>
+            <div class="col-md-6">
+              <label for="resTime" class="form-label">Time</label>
+              <input id="resTime" type="time" class="form-control" required />
+            </div>
+            <div class="col-12">
+              <label for="resRequest" class="form-label">Special Request</label>
+              <textarea id="resRequest" class="form-control" rows="3"></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn alt-btn">Submit Reservation</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== END: Reservation Form ===== -->
+
+  <!-- ===== START: Reservation Modal ===== -->
+  <div class="modal fade" id="reservationModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Reservation Confirmed</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <pre id="reservationSummaryText" class="mb-0" style="white-space: pre-wrap;"></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ===== END: Reservation Modal ===== -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
